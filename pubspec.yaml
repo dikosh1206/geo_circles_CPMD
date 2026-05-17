@@ -1,0 +1,52 @@
+name: geo_circles_app
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # Карты и локация
+  google_maps_flutter: ^2.5.3
+  geolocator: ^10.1.0
+
+  # Firebase
+  firebase_core: ^2.24.2
+  firebase_auth: ^4.16.0
+  cloud_firestore: ^4.17.5
+  firebase_storage: ^11.6.5
+
+  # Архитектура
+  provider: ^6.1.1
+
+  # Камера
+  image_picker: ^1.0.7
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  # Пакет для автоматической генерации иконок
+  flutter_launcher_icons: ^0.13.1
+
+# Настройки иконки приложения
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/images/app_icon.png"
+  adaptive_icon_background: "#000000"
+  adaptive_icon_foreground: "assets/images/app_icon.png"
+
+flutter:
+  uses-material-design: true
+
+  # Регистрация всех картинок
+  assets:
+    - assets/images/splash_bg.png
+    - assets/images/app_icon.png

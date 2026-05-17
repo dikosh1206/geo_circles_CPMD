@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "183798446991",
+    "project_id": "geocircles-3fd5b",
+    "storage_bucket": "geocircles-3fd5b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:183798446991:android:1a912cfb42ff8de9e469fa",
+        "android_client_info": {
+          "package_name": "com.aldiyar.geo_circles_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDJ-CF4ZLGL1p1du6X7es4IBANM-Jnr4Bs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
